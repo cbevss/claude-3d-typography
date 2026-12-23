@@ -1,0 +1,13 @@
+{
+  "view_transform": "Standard",
+  "background": "#101318",
+  "world_strength": 1.0,
+  "face": {"colour": "#f2efe8", "roughness": 0.45, "metallic": 0.0},
+  "bevel": {"colour": "#ffffff", "roughness": 0.2, "metallic": 0.0},
+  "side": {"colour": "#3a4658", "roughness": 0.55, "metallic": 0.0},
+  "lights": [
+    {"name": "key", "position": [-3.0, -4.0, 3.0], "size": 3.0, "power": 300.0, "colour": "#fff4e6"},
+    {"name": "fill", "position": [4.0, -3.5, 0.5], "size": 4.0, "power": 90.0, "colour": "#dce8ff"},
+    {"name": "rim", "position": [2.0, 2.5, 3.0], "size": 1.5, "power": 220.0, "colour": "#ffffff"}
+  ]
+}

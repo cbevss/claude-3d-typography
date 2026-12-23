@@ -1,0 +1,14 @@
+{
+  "view_transform": "Standard",
+  "background": "#0b0d10",
+  "world_strength": 1.0,
+  "reflections": {"low": "#1a120a", "high": "#fff2dc", "strength": 0.8, "sweep": 1.0, "range": [-0.8, 0.0]},
+  "face": {"colour": "#d9a040", "roughness": 0.24, "metallic": 1.0},
+  "bevel": {"colour": "#ffdf9a", "roughness": 0.12, "metallic": 1.0},
+  "side": {"colour": "#4a3212", "roughness": 0.35, "metallic": 1.0},
+  "lights": [
+    {"name": "softbox", "position": [-1.0, -5.0, 2.0], "size": 7.0, "power": 120.0, "colour": "#fff6ea"},
+    {"name": "strip", "position": [5.0, -2.0, 1.0], "size": 2.0, "power": 120.0, "colour": "#cfe0ff"},
+    {"name": "top", "position": [0.0, -0.5, 4.5], "size": 3.0, "power": 160.0, "colour": "#ffffff"}
+  ]
+}

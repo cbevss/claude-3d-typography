@@ -1,0 +1,14 @@
+{
+  "name": "three-title",
+  "private": true,
+  "type": "module",
+  "scripts": {"render": "node capture.mjs"},
+  "dependencies": {
+    "three": "0.188.0",
+    "troika-three-text": "0.54.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  }
+}

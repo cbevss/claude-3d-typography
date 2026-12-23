@@ -1,0 +1,32 @@
+# Fill in before building a dimensional title. Sizes are in cap heights unless stated.
+title:
+  text: "NORTHLINE"
+  second_line: "made to be read"
+font:
+  file: "templates/fonts/Inter-Bold-subset.ttf"
+  version: "4.001"
+  licence: "SIL OFL 1.1"
+  licence_file: "templates/fonts/OFL.txt"
+  modification_allowed: true
+  video_use_covered: true
+delivery:
+  resolution: [1920, 1080]
+  fps: 24
+  seconds_on_screen: 4.0
+  safe_inset: 0.05
+geometry:
+  depth: 0.18
+  bevel: 0.008
+  tracking_milli_em: 40
+camera:
+  max_yaw_deg: 18
+  max_pitch_deg: 6
+look:
+  preset: "templates/looks/brass.json"
+  brand_face_colour: "#e9c27a"
+  background: "#0b0d10"
+motion:
+  preset: "flip"
+  order: "centre"
+  letter_frames: 18
+  total_frames: 34
